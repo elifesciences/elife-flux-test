@@ -16,6 +16,5 @@ resources:
 - ../../metrics-server
 - ../../namespace-editors-role
 - ../../reloader
-- ../../template-controller
 - ../../traefik
 - ../../vector
