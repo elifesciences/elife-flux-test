@@ -21,6 +21,7 @@ spec:
 
   values:
     role: Agent
+    podPriorityClassName: system-node-critical
     resources:
       requests:
         cpu: 10m
